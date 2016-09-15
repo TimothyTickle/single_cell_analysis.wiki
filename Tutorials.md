@@ -4,16 +4,17 @@ There are many great places to get some experience performing single-cell RNA-Se
 [Seurat](http://satijalab.org/seurat/pbmc-tutorial.html)
 
 ## Cell Clustering and Cell Sub-population Identification
-Tutorial on SCDE and Pagoda
-http://hms-dbmi.github.io/scde/tutorials.html
+[Seurat](http://satijalab.org/seurat/pbmc-tutorial.html)
 
 ## Differential Expression
-
-## Spatial Analysis
+[Seurat](http://satijalab.org/seurat/pbmc-tutorial.html)
+[SCDE](http://hms-dbmi.github.io/scde/diffexp.html)
 
 ## Gene Set Enrichment
-Tutorial on Monocle
-http://bioconductor.org/packages/release/bioc/vignettes/monocle/inst/doc/monocle-vignette.pdf
+[Pagoda](http://hms-dbmi.github.io/scde/pagoda.html)
+
+## Time Series
+[Monocle2](http://cole-trapnell-lab.github.io/monocle-release/downloads/monocle-vignette.pdf)
 
 Tutorial on RaceID
 https://github.com/dgrun/RaceID/blob/master/Reference_manual_RaceID.pdf
