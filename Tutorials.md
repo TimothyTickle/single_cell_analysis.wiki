@@ -5,6 +5,7 @@ There are many great places to get some experience performing single-cell RNA-Se
 
 ## Cell Clustering and Cell Sub-population Identification
 [Seurat](http://satijalab.org/seurat/pbmc-tutorial.html)
+[RaceID](https://github.com/dgrun/RaceID/blob/master/Reference_manual_RaceID.pdf)
 
 ## Differential Expression
 [Seurat](http://satijalab.org/seurat/pbmc-tutorial.html)
@@ -15,6 +16,3 @@ There are many great places to get some experience performing single-cell RNA-Se
 
 ## Time Series
 [Monocle2](http://cole-trapnell-lab.github.io/monocle-release/downloads/monocle-vignette.pdf)
-
-Tutorial on RaceID
-https://github.com/dgrun/RaceID/blob/master/Reference_manual_RaceID.pdf
