@@ -39,6 +39,10 @@ Single-Cell RNA-Seq Data”, 2016 ([ [Preprint] ](http://biorxiv.org/content/ear
 Consensus clustering of single-cell RNA-Seq data  
 _Kiselev VY, Kirschner K, Schaub MT, Andrews T, Yiu A, Chandra T, Natarajan KN, Reik W, Barahona M, Green AR, Hemberg M. (2016) SC3 – consensus clustering of single-cell RNA-Seq data. bioRXiv [Epub ahead of print]._
 
+**SPADE - (Spanning-tree Progression Analysis of Density-normalized Events) ([Website](https://github.com/nolanlab/spade))**  
+Density-based visualization and cellular hierarchy inference
+_Anchang B., Hart TD., Bendall SC., Qiu P., Bjornson Z., Linderman M., Nolan GP., Plevritis SK. (2016) Visualization and cellular hierarchy inference of single-cell data using SPADE. Nat Protoc 11(7):1264-79._
+
 **Pagoda ([Website](http://pklab.med.harvard.edu/scde/index.html))**  
 Pathway and gene set overdispersion analysis  
 _Fan J., Salathia N., Liu R., Kaeser G., Yung Y., Herman J., Kaper F., Fan JB., Zhang K., Chun J., and Kharchenko PV. (2016) Characterizing transcriptional heterogeneity through pathway and gene set overdispersion analysis. Nature Methods, 13, 241–244 doi:10.1038/nmeth.3734_  
