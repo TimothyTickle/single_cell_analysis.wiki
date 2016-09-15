@@ -3,7 +3,7 @@
 Single-cell RNA-Seq data is different that population based data. This data has more sparsity, contains differently behaved distributions, and has resolution bringing to focus new signal (like cell-cycle, potentially as a batch effect...yeah cool :-) ). With great power comes great responsibility, here are tools specifically intended for single-cell RNA-Seq.
 
 ### 2014
-**Monocle ([Website](http://bioconductor.org/packages/release/bioc/html/monocle.html))**  
+**Monocle(2) ([Website](http://cole-trapnell-lab.github.io/monocle-release))**  
 Differential expression and time-series analysis.  
 _Trapnell C., Cacchiarelli D., Grimsby J., Pokharel P., Li S., Morse M., Lennon NJ., Livak KJ., Mikkelsen TS. and Rinn JL. (2014). “The dynamics and regulators of cell fate decisions are revealed by pseudo-temporal ordering of single cells.” Nature Biotechnology._  
 
