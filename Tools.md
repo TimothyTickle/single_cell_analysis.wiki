@@ -20,7 +20,7 @@ Data drive framework for evaluating and performing normalization
 _Risso, D., Ngai, J., Speed, T.P., and Dudoit, S. (2014) Normalization of RNA-seq data using factor analysis of control genes or samples. Nat. Biotech., 32, 896–902._  
 
 ### 2015
-**Seurate ([Website](http://satijalab.org/seurat))**  
+**Seurat ([Website](http://satijalab.org/seurat))**  
 R package for exploration, QC, statistical analysis, and spatial analysis. A great place to start!
 _Satija R., Farrell JA., Gennert D., Schier AF., Regev A. (2015) Spatial reconstruction of single-cell gene expression data.
 Nature Biotechnology 33, 495–502  doi:10.1038/nbt.3192_  
