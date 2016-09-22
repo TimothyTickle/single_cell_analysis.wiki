@@ -41,7 +41,7 @@ _Kiselev VY, Kirschner K, Schaub MT, Andrews T, Yiu A, Chandra T, Natarajan KN, 
 
 **SCATER ([Website](https://github.com/davismcc/scater))**  
 Quality control, preprocessing, and visualization of single-cell RNA-Seq data.  
-_McCarthy DJ, Campbell KR, Lun ATL, Wills QF. (2016) scater: pre-processing, quality control, normalisation and visualisation of single-cell RNA-seq data in R  bioRXiv [Epub ahead of print]._ 
+_McCarthy DJ, Campbell KR, Lun ATL, Wills QF. (2016) scater: pre-processing, quality control, normalisation and visualisation of single-cell RNA-seq data in R  bioRXiv [Epub ahead of print](http://biorxiv.org/content/biorxiv/early/2016/08/15/069633.full.pdf)._ 
 
 **SPADE - (Spanning-tree Progression Analysis of Density-normalized Events) ([Website](https://github.com/nolanlab/spade))**  
 Density-based visualization and cellular hierarchy inference.  
