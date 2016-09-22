@@ -39,7 +39,7 @@ Single-Cell RNA-Seq Data”, 2016 ([ [Preprint] ](http://biorxiv.org/content/ear
 Consensus clustering of single-cell RNA-Seq data  
 _Kiselev VY, Kirschner K, Schaub MT, Andrews T, Yiu A, Chandra T, Natarajan KN, Reik W, Barahona M, Green AR, Hemberg M. (2016) SC3 – consensus clustering of single-cell RNA-Seq data. bioRXiv [Epub ahead of print]._  
 
-**SCATER ([Website](https://github.com/davismcc/scater))***
+**SCATER ([Website](https://github.com/davismcc/scater))**
 _McCarthy DJ, Campbell KR, Lun ATL, Wills QF. Quality control, preprocessing, and visualization of single-cell RNA-Seq data.
 (2016) scater: pre-processing, quality control, normalisation and visualisation of single-cell RNA-seq data in R  bioRXiv [Epub ahead of print]._ 
 
