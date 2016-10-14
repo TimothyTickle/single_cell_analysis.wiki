@@ -1,6 +1,6 @@
 # Welcome!
 
-Thank you for visiting this Single Cell RNA-Seq Analysis Workshop resource, I hope you will find it informative.
+Thank you for visiting this single-cell RNA-Seq Analysis Workshop resource, I hope you will find it informative.
 
 ### We are open source!
 You are welcome to add to this open source resource.   
