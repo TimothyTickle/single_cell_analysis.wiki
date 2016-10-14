@@ -1,6 +1,6 @@
 # Single-cell RNA-Seq Data is Unique, use Appropriate Tools
 
-Single-cell RNA-Seq data is different that population based data. This data has more sparsity, contains differently behaved distributions, and has resolution bringing to focus new signal (like cell-cycle, potentially as a batch effect...yeah cool :-) ). With great power comes great responsibility.
+Single-cell RNA-Seq data is different than population based RNA-Seq data. This data has more sparsity, contains differently behaved distributions, and has resolution bringing to focus new signal (like cell-cycle, potentially as a batch effect...yeah cool :-) ). With great power comes great responsibility.
 
 Here are tools specifically highlighted or mentioned in the workshop. Other tools can be found in the [awesome list.](https://github.com/seandavi/awesome-single-cell).
 
