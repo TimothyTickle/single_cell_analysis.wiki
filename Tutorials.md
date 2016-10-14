@@ -2,6 +2,6 @@ The web provides many great places to get experience performing single-cell RNA-
 
 [Pagoda](http://hms-dbmi.github.io/scde/pagoda.html)   
 [Scater](https://github.com/davismcc/scater/blob/master/vignettes/vignette.Rmd)   
-[SCONE](https://github.com/YosefLab/scone/blob/develop/vignettes/sconeTutorial.Rmd)   
 [SCDE](http://hms-dbmi.github.io/scde/diffexp.html)   
+[SCONE](https://github.com/YosefLab/scone/blob/develop/vignettes/sconeTutorial.Rmd)   
 [Seurat](http://satijalab.org/seurat/pbmc-tutorial.html)   
